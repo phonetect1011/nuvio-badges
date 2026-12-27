@@ -1,9 +1,11 @@
 # Badges for Nuvio
 
-Original 4K, 1080p and 720p badges in 14 styles.
+Original 4K, 1080p and 720p badges in 24 styles.
 
 ![Modern 1](preview-modern-1.png)
 ![Modern 2](preview-modern-2.png)
+![Modern 3](preview-modern-3.png)
+![Modern 4](preview-modern-4.png)
 ![Movie and TV](preview-movie.png)
 
 | Style | Badge URL |
@@ -18,6 +20,16 @@ Original 4K, 1080p and 720p badges in 14 styles.
 | Glow Ring | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/aurora.json` |
 | Speed | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/speed.json` |
 | Player | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/play.json` |
+| Duo | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/duo.json` |
+| Key | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/key.json` |
+| Clear Glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clear.json` |
+| Pure | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pure.json` |
+| Brushed Metal | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/metal.json` |
+| Overlap | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/overlap.json` |
+| Fade | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dots.json` |
+| Dial | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dial.json` |
+| Fill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fill.json` |
+| Rank | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rank.json` |
 | Ticket Stub | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stub.json` |
 | Clapperboard | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clapper.json` |
 | Retro TV | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tv.json` |
