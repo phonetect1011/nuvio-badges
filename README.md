@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-Original 4K, 1080p and 720p badges in 24 styles.
+Original 4K, 1080p and 720p badges in 34 styles.
 
 **How to use:** find the number next to the badge you like in a picture, then copy the link with the same number from the table under it. Paste that link into Nuvio's badge setting.
 
@@ -62,6 +62,30 @@ Original 4K, 1080p and 720p badges in 24 styles.
 | **40** | Dial | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dial.json` |
 | **41** | Fill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fill.json` |
 | **42** | Rank | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rank.json` |
+
+## Modern: 43 to 47
+
+![Badges 43 to 47](preview-modern-5.png)
+
+| No. | Style | Badge URL |
+|---|---|---|
+| **43** | Flow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/flow.json` |
+| **44** | Edge | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/edge.json` |
+| **45** | Stripes | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stripes.json` |
+| **46** | Fold | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fold.json` |
+| **47** | Horizon | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/horizon.json` |
+
+## Modern: 48 to 52
+
+![Badges 48 to 52](preview-modern-6.png)
+
+| No. | Style | Badge URL |
+|---|---|---|
+| **48** | Gloss | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gloss.json` |
+| **49** | Invert | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/invert.json` |
+| **50** | Stack | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stack.json` |
+| **51** | HUD | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hud.json` |
+| **52** | Luxe | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/luxe.json` |
 
 Numbers that are missing are designs that were not released.
 
