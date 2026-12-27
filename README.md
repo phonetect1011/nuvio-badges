@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-Original 4K, 1080p and 720p badges in 34 styles.
+Original 4K, 1080p and 720p badges in 44 styles.
 
 **How to use:** find the number next to the badge you like in a picture, then copy the link with the same number from the table under it. Paste that link into Nuvio's badge setting.
 
@@ -88,6 +88,30 @@ Each pack contains only three badges: 4K, 1080p and 720p.
 | **50** | Stack | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stack.json` |
 | **51** | HUD | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hud.json` |
 | **52** | Luxe | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/luxe.json` |
+
+## Modern: 53 to 57
+
+![Badges 53 to 57](preview-modern-7.png)
+
+| No. | Style | Badge URL |
+|---|---|---|
+| **53** | Echo | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/echo.json` |
+| **54** | Spotlight | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/spotlight.json` |
+| **55** | Hex | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hex.json` |
+| **56** | Toggle | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/toggle.json` |
+| **57** | Stencil | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stencil.json` |
+
+## Modern: 58 to 62
+
+![Badges 58 to 62](preview-modern-8.png)
+
+| No. | Style | Badge URL |
+|---|---|---|
+| **58** | Neon Tube | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tube.json` |
+| **59** | Ignite | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ignite.json` |
+| **60** | Beads | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/beads.json` |
+| **61** | Corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/corner.json` |
+| **62** | Contour | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/contour.json` |
 
 Numbers that are missing are designs that were not released.
 
