@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-94 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
+104 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -40,7 +40,11 @@
 
 ![Badges 86 to 90](preview-18.png)
 
-![Badges 91 to 94](preview-19.png)
+![Badges 91 to 95](preview-19.png)
+
+![Badges 96 to 100](preview-20.png)
+
+![Badges 101 to 104](preview-21.png)
 
 ## Badge list
 
@@ -140,6 +144,16 @@
 | **92** | **Flare**: Bright glass with a sparkle in the corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/flare.json` |
 | **93** | **Punch**: Letters cut right through shiny glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/punch.json` |
 | **94** | **Shard**: Coloured glass with lots of light streaks | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/shard.json` |
+| **95** | **Deck**: Wide white number over a shiny glass label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/deck.json` |
+| **96** | **Sprint**: Leaning number over a leaning label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/sprint.json` |
+| **97** | **Lumen**: Number on a glowing tube of light with the label below | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/lumen.json` |
+| **98** | **Header**: Label bar on top with the number below | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/header.json` |
+| **99** | **Rise**: Bar colour climbing up into the number | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rise.json` |
+| **100** | **Meter**: Number over three bars that fill up with quality | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/meter.json` |
+| **101** | **Wire**: Number over an outlined label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/wire.json` |
+| **102** | **Accent**: Coloured K or P over a white label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/accent.json` |
+| **103** | **Round**: Soft rounded number over a pill label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/round.json` |
+| **104** | **Ledge**: Number standing on a 3D shelf | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ledge.json` |
 
 ---
 
