@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-69 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
+79 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -30,7 +30,11 @@
 
 ![Badges 61 to 65](preview-13.png)
 
-![Badges 66 to 69](preview-14.png)
+![Badges 66 to 70](preview-14.png)
+
+![Badges 71 to 75](preview-15.png)
+
+![Badges 76 to 79](preview-16.png)
 
 ## Badge list
 
@@ -105,6 +109,16 @@
 | **67** | **Puff**: Puffy balloon letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/puff.json` |
 | **68** | **Pearl**: Pearly white plate with coloured letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pearl.json` |
 | **69** | **Offset**: Colour block with an outline shifted to the side | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/offset.json` |
+| **70** | **Tablet**: Medicine capsule with a white K or P end | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tablet.json` |
+| **71** | **Pair**: Bright pill joined to an outlined label pill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pair.json` |
+| **72** | **Plasma**: Dark pill with glowing lava-lamp blobs | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/plasma.json` |
+| **73** | **Candy**: Glossy pill with candy stripes | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/candy.json` |
+| **74** | **Orbit**: Bright pill inside a thin ring with a small moon | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/orbit.json` |
+| **75** | **Dunes**: Pill with a tiny sunset, hills and a sun | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dunes.json` |
+| **76** | **Comet**: Dark pill with two streaks of light around the edge | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/comet.json` |
+| **77** | **Jelly**: Shiny see-through jelly pill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/jelly.json` |
+| **78** | **Float**: White pill hovering over a coloured glow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/float.json` |
+| **79** | **Gap**: Thin outlined pill with the label set into the line | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gap.json` |
 
 ---
 
