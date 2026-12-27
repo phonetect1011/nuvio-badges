@@ -1,0 +1,52 @@
+{
+ "filters": [
+  {
+   "id": "res-4k",
+   "groupId": "resolution",
+   "name": "4K UHD",
+   "pattern": "(?is)(?:^(?:(?!\\b(?:4320p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:2160p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:8k|2k|qhd|fhd|full[\\s._-]*hd)\\b).)*?\\b(?:4k|uhd|ultra[\\s._-]*hd)\\b)",
+   "imageURL": "https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/images/shade/4k.png",
+   "tagColor": "#00000000",
+   "borderColor": "#00000000",
+   "textColor": "#00000000",
+   "tagStyle": "filled and bordered",
+   "isEnabled": true,
+   "type": "filter"
+  },
+  {
+   "id": "res-1080p",
+   "groupId": "resolution",
+   "name": "1080p FHD",
+   "pattern": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:1080p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:8k|4k|uhd|ultra[\\s._-]*hd|2k|qhd)\\b).)*?\\b(?:fhd|full[\\s._-]*hd)\\b)",
+   "imageURL": "https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/images/shade/1080p.png",
+   "tagColor": "#00000000",
+   "borderColor": "#00000000",
+   "textColor": "#00000000",
+   "tagStyle": "filled and bordered",
+   "isEnabled": true,
+   "type": "filter"
+  },
+  {
+   "id": "res-720p",
+   "groupId": "resolution",
+   "name": "720p HD",
+   "pattern": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:720p)\\b)",
+   "imageURL": "https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/images/shade/720p.png",
+   "tagColor": "#00000000",
+   "borderColor": "#00000000",
+   "textColor": "#00000000",
+   "tagStyle": "filled and bordered",
+   "isEnabled": true,
+   "type": "filter"
+  }
+ ],
+ "groups": [
+  {
+   "id": "resolution",
+   "name": "Resolution",
+   "color": "#00000000",
+   "borderColor": "#00000000",
+   "isExpanded": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-49 original badge styles. Each one has a 4K, 1080p and 720p badge.
+59 original badge styles. Each one has a 4K, 1080p and 720p badge.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -22,7 +22,11 @@
 
 ![Badges 41 to 45](preview-9.png)
 
-![Badges 46 to 49](preview-10.png)
+![Badges 46 to 50](preview-10.png)
+
+![Badges 51 to 55](preview-11.png)
+
+![Badges 56 to 59](preview-12.png)
 
 ## Badge list
 
@@ -77,6 +81,16 @@
 | **47** | **Bracket**: White letters between two colourful brackets | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/bracket.json` |
 | **48** | **Ribbon**: Stitched ribbon banner with folded ends | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ribbon.json` |
 | **49** | **Mirror**: Glowing letters reflected on a shiny floor | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/mirror.json` |
+| **50** | **Frost**: Frosted glass card with glowing colour circles behind it | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/frost.json` |
+| **51** | **Hollow**: Dark slanted letters with a glowing colour outline | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hollow.json` |
+| **52** | **Studio**: Big white number over a coloured label bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/studio.json` |
+| **53** | **Liquid**: Letters filled with shimmering, pearly colour | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/liquid.json` |
+| **54** | **Rim**: Black button with light catching the edges | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rim.json` |
+| **55** | **Tile**: White number with the K or P in its own glossy tile | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tile.json` |
+| **56** | **Fluted**: Colour glowing through ribbed glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fluted.json` |
+| **57** | **Capsule**: White pill with 3, 2 or 1 quality bars | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/capsule.json` |
+| **58** | **Shade**: Bright block with a long, clean shadow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/shade.json` |
+| **59** | **Haze**: Dark card with colour glowing up from the bottom | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/haze.json` |
 
 ---
 
