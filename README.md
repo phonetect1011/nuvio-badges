@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-79 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
+84 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -34,7 +34,9 @@
 
 ![Badges 71 to 75](preview-15.png)
 
-![Badges 76 to 79](preview-16.png)
+![Badges 76 to 80](preview-16.png)
+
+![Badges 81 to 84](preview-17.png)
 
 ## Badge list
 
@@ -119,6 +121,11 @@
 | **77** | **Jelly**: Shiny see-through jelly pill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/jelly.json` |
 | **78** | **Float**: White pill hovering over a coloured glow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/float.json` |
 | **79** | **Gap**: Thin outlined pill with the label set into the line | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gap.json` |
+| **80** | **Prism**: Shiny hologram glass in red, blue and purple | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/prism.json` |
+| **81** | **Vivid**: Deep red, blue and purple glass with white letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/vivid.json` |
+| **82** | **Onyx**: Black glass with coloured edges and reflections | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/onyx.json` |
+| **83** | **Opal**: Shiny hologram glass pill in red, blue and purple | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/opal.json` |
+| **84** | **Foil**: Shiny glass letters with no background | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/foil.json` |
 
 ---
 
