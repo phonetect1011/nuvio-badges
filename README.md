@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-84 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
+94 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -36,7 +36,11 @@
 
 ![Badges 76 to 80](preview-16.png)
 
-![Badges 81 to 84](preview-17.png)
+![Badges 81 to 85](preview-17.png)
+
+![Badges 86 to 90](preview-18.png)
+
+![Badges 91 to 94](preview-19.png)
 
 ## Badge list
 
@@ -126,6 +130,16 @@
 | **82** | **Onyx**: Black glass with coloured edges and reflections | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/onyx.json` |
 | **83** | **Opal**: Shiny hologram glass pill in red, blue and purple | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/opal.json` |
 | **84** | **Foil**: Shiny glass letters with no background | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/foil.json` |
+| **85** | **Gel**: Soft shiny glass with dark letters, no border | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gel.json` |
+| **86** | **Jewel**: Deep coloured glass with white letters, no border | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/jewel.json` |
+| **87** | **Neo**: Deep coloured glass pill, no border | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/neo.json` |
+| **88** | **Laser**: Glowing glass letters with no background | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/laser.json` |
+| **89** | **Midnight**: Black glass with shiny coloured letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/midnight.json` |
+| **90** | **Blade**: Slanted coloured glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/blade.json` |
+| **91** | **Tint**: See-through tinted glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tint.json` |
+| **92** | **Flare**: Bright glass with a sparkle in the corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/flare.json` |
+| **93** | **Punch**: Letters cut right through shiny glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/punch.json` |
+| **94** | **Shard**: Coloured glass with lots of light streaks | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/shard.json` |
 
 ---
 
