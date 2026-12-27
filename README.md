@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-59 original badge styles. Each one has a 4K, 1080p and 720p badge.
+69 original badge styles. Each one has a 4K, 1080p and 720p badge.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -26,7 +26,11 @@
 
 ![Badges 51 to 55](preview-11.png)
 
-![Badges 56 to 59](preview-12.png)
+![Badges 56 to 60](preview-12.png)
+
+![Badges 61 to 65](preview-13.png)
+
+![Badges 66 to 69](preview-14.png)
 
 ## Badge list
 
@@ -91,6 +95,16 @@
 | **57** | **Capsule**: White pill with 3, 2 or 1 quality bars | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/capsule.json` |
 | **58** | **Shade**: Bright block with a long, clean shadow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/shade.json` |
 | **59** | **Haze**: Dark card with colour glowing up from the bottom | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/haze.json` |
+| **60** | **Cutout**: Letters cut right through a bright colour block | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/cutout.json` |
+| **61** | **Crescent**: Dark pill with a glowing crescent on the left | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/crescent.json` |
+| **62** | **Notch**: White card with a coloured quality tab on top | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/notch.json` |
+| **63** | **Soft**: Soft dark button with coloured letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/soft.json` |
+| **64** | **Beams**: Slanted plate with light beams across it | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/beams.json` |
+| **65** | **Swoosh**: Slanted letters with a coloured sweep underneath | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/swoosh.json` |
+| **66** | **Trail**: Pill where the colour fades away to the right | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/trail.json` |
+| **67** | **Puff**: Puffy balloon letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/puff.json` |
+| **68** | **Pearl**: Pearly white plate with coloured letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pearl.json` |
+| **69** | **Offset**: Colour block with an outline shifted to the side | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/offset.json` |
 
 ---
 
