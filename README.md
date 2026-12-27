@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-69 original badge styles. Each one has 220 matching badges: 4K, 1080p, 720p and other resolutions, Dolby Vision, HDR, Atmos and other audio, sources, codecs, streaming apps, languages and subtitles.
+69 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -108,4 +108,4 @@
 
 ---
 
-The badge artwork is original. The rules that match badges to streams come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) by farizmohd70, MIT licence, with a few audio and HDR rules changed. See `LICENSE-FR-Badges`.
+The badge artwork is original. The rules that match badges to streams come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) by farizmohd70, MIT licence. See `LICENSE-FR-Badges`.
