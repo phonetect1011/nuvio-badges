@@ -1,120 +1,76 @@
 # Badges for Nuvio
 
-Original 4K, 1080p and 720p badges in 44 styles.
+44 original badge styles. Each one has a 4K, 1080p and 720p badge.
 
-**How to use:** find the number next to the badge you like in a picture, then copy the link with the same number from the table under it. Paste that link into Nuvio's badge setting.
+**How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
-Each pack contains only three badges: 4K, 1080p and 720p.
+![Badges 1 to 5](preview-1.png)
 
-## Movie and TV: 9 to 12
+![Badges 6 to 10](preview-2.png)
 
-![Badges 9 to 12](preview-movie.png)
+![Badges 11 to 15](preview-3.png)
 
-| No. | Style | Badge URL |
+![Badges 16 to 20](preview-4.png)
+
+![Badges 21 to 25](preview-5.png)
+
+![Badges 26 to 30](preview-6.png)
+
+![Badges 31 to 35](preview-7.png)
+
+![Badges 36 to 40](preview-8.png)
+
+![Badges 41 to 44](preview-9.png)
+
+## Badge list
+
+| No. | Description | URL |
 |---|---|---|
-| **9** | Ticket Stub | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stub.json` |
-| **10** | Clapperboard | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clapper.json` |
-| **11** | Retro TV | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tv.json` |
-| **12** | Cinema Marquee | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/marquee.json` |
+| **1** | **Ticket Stub**: Torn cinema ticket with stars and a barcode | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stub.json` |
+| **2** | **Clapperboard**: Film clapperboard with striped top | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clapper.json` |
+| **3** | **Retro TV**: Old TV with antenna and colour bars | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tv.json` |
+| **4** | **Cinema Marquee**: Cinema sign with light bulbs around it | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/marquee.json` |
+| **5** | **Glass**: Colourful blurred glass pill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/glass.json` |
+| **6** | **Split**: Bright block with a dark slanted end | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/split.json` |
+| **7** | **Chrome**: Shiny gold, silver and copper letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/chrome.json` |
+| **8** | **3D Block**: Chunky 3D letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/block.json` |
+| **9** | **Slice**: Letters sliced in half, white over colour | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/slice.json` |
+| **10** | **Holo**: Rainbow hologram sticker | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/holo.json` |
+| **11** | **Viewfinder**: Camera viewfinder corners with a record dot | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/finder.json` |
+| **12** | **Glow Ring**: Dark pill with a glowing coloured ring | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/aurora.json` |
+| **13** | **Speed**: Slanted letters with speed lines | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/speed.json` |
+| **14** | **Player**: Play button with a progress bar | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/play.json` |
+| **15** | **Duo**: Glossy pill with a white centre | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/duo.json` |
+| **16** | **Key**: Dark keyboard key with a small light | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/key.json` |
+| **17** | **Clear Glass**: See-through dark glass pill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clear.json` |
+| **18** | **Pure**: Bold gradient letters, no background | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pure.json` |
+| **19** | **Brushed Metal**: Engraved gold, silver and copper plates | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/metal.json` |
+| **20** | **Overlap**: Two overlapping colour shapes | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/overlap.json` |
+| **21** | **Fade**: Colour block fading into dots | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dots.json` |
+| **22** | **Dial**: Ring that fills up with quality | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dial.json` |
+| **23** | **Fill**: Outlined letters filled with liquid | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fill.json` |
+| **24** | **Rank**: Coloured tile with 3, 2 or 1 arrows | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rank.json` |
+| **25** | **Flow**: Layered colourful waves | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/flow.json` |
+| **26** | **Edge**: Dark card with a coloured edge and lines | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/edge.json` |
+| **27** | **Stripes**: Retro stripes curving behind the letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stripes.json` |
+| **28** | **Fold**: Letters on folded paper panels | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fold.json` |
+| **29** | **Horizon**: Dark card with a thin glowing curve | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/horizon.json` |
+| **30** | **Gloss**: Shiny candy-style letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gloss.json` |
+| **31** | **Invert**: Colours swap halfway across | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/invert.json` |
+| **32** | **Stack**: Stacked cards, more cards for higher quality | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stack.json` |
+| **33** | **HUD**: Glowing sci-fi game panel | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hud.json` |
+| **34** | **Luxe**: Black plate with gold, silver or rose gold trim | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/luxe.json` |
+| **35** | **Echo**: White letters with trailing outlines | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/echo.json` |
+| **36** | **Spotlight**: Stage light shining on the letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/spotlight.json` |
+| **37** | **Hex**: Six-sided plate with honeycomb pattern | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hex.json` |
+| **38** | **Toggle**: Switch turned on with a tick | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/toggle.json` |
+| **39** | **Stencil**: Bold stencil letters on a bright block | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stencil.json` |
+| **40** | **Neon Tube**: Glowing neon sign letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tube.json` |
+| **41** | **Ignite**: Racing letters with a hot glow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ignite.json` |
+| **42** | **Beads**: A coloured circle for each character | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/beads.json` |
+| **43** | **Corner**: White card with a folded coloured corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/corner.json` |
+| **44** | **Contour**: Glowing map lines behind white letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/contour.json` |
 
-## Modern: 13 to 17
+---
 
-![Badges 13 to 17](preview-modern-1.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **13** | Glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/glass.json` |
-| **14** | Split | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/split.json` |
-| **15** | Chrome | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/chrome.json` |
-| **16** | 3D Block | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/block.json` |
-| **17** | Slice | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/slice.json` |
-
-## Modern: 18 to 22
-
-![Badges 18 to 22](preview-modern-2.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **18** | Holo | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/holo.json` |
-| **19** | Viewfinder | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/finder.json` |
-| **20** | Glow Ring | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/aurora.json` |
-| **21** | Speed | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/speed.json` |
-| **22** | Player | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/play.json` |
-
-## Modern: 33 to 37
-
-![Badges 33 to 37](preview-modern-3.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **33** | Duo | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/duo.json` |
-| **34** | Key | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/key.json` |
-| **35** | Clear Glass | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/clear.json` |
-| **36** | Pure | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/pure.json` |
-| **37** | Brushed Metal | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/metal.json` |
-
-## Modern: 38 to 42
-
-![Badges 38 to 42](preview-modern-4.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **38** | Overlap | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/overlap.json` |
-| **39** | Fade | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dots.json` |
-| **40** | Dial | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/dial.json` |
-| **41** | Fill | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fill.json` |
-| **42** | Rank | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/rank.json` |
-
-## Modern: 43 to 47
-
-![Badges 43 to 47](preview-modern-5.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **43** | Flow | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/flow.json` |
-| **44** | Edge | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/edge.json` |
-| **45** | Stripes | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stripes.json` |
-| **46** | Fold | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/fold.json` |
-| **47** | Horizon | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/horizon.json` |
-
-## Modern: 48 to 52
-
-![Badges 48 to 52](preview-modern-6.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **48** | Gloss | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/gloss.json` |
-| **49** | Invert | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/invert.json` |
-| **50** | Stack | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stack.json` |
-| **51** | HUD | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hud.json` |
-| **52** | Luxe | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/luxe.json` |
-
-## Modern: 53 to 57
-
-![Badges 53 to 57](preview-modern-7.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **53** | Echo | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/echo.json` |
-| **54** | Spotlight | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/spotlight.json` |
-| **55** | Hex | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/hex.json` |
-| **56** | Toggle | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/toggle.json` |
-| **57** | Stencil | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/stencil.json` |
-
-## Modern: 58 to 62
-
-![Badges 58 to 62](preview-modern-8.png)
-
-| No. | Style | Badge URL |
-|---|---|---|
-| **58** | Neon Tube | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/tube.json` |
-| **59** | Ignite | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ignite.json` |
-| **60** | Beads | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/beads.json` |
-| **61** | Corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/corner.json` |
-| **62** | Contour | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/contour.json` |
-
-Numbers that are missing are designs that were not released.
-
-## Credit
-
-All badge artwork here is original. The rules that match badges to streams come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) by farizmohd70, MIT licence. See `LICENSE-FR-Badges`.
+The badge artwork is original. The rules that match badges to streams come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) by farizmohd70, MIT licence. See `LICENSE-FR-Badges`.
