@@ -4,6 +4,8 @@ Original 4K, 1080p and 720p badges in 34 styles.
 
 **How to use:** find the number next to the badge you like in a picture, then copy the link with the same number from the table under it. Paste that link into Nuvio's badge setting.
 
+Each pack contains only three badges: 4K, 1080p and 720p.
+
 ## Movie and TV: 9 to 12
 
 ![Badges 9 to 12](preview-movie.png)
@@ -91,4 +93,4 @@ Numbers that are missing are designs that were not released.
 
 ## Credit
 
-All other badges and the matching rules come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) (Neon Icon) by farizmohd70, MIT licence. See `LICENSE-FR-Badges`.
+All badge artwork here is original. The rules that match badges to streams come from [FR-Badges](https://github.com/farizmohd70/FR-Badges) by farizmohd70, MIT licence. See `LICENSE-FR-Badges`.
