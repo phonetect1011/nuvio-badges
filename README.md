@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-44 original badge styles. Each one has a 4K, 1080p and 720p badge.
+49 original badge styles. Each one has a 4K, 1080p and 720p badge.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
@@ -20,7 +20,9 @@
 
 ![Badges 36 to 40](preview-8.png)
 
-![Badges 41 to 44](preview-9.png)
+![Badges 41 to 45](preview-9.png)
+
+![Badges 46 to 49](preview-10.png)
 
 ## Badge list
 
@@ -70,6 +72,11 @@
 | **42** | **Beads**: A coloured circle for each character | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/beads.json` |
 | **43** | **Corner**: White card with a folded coloured corner | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/corner.json` |
 | **44** | **Contour**: Glowing map lines behind white letters | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/contour.json` |
+| **45** | **Nebula**: Colourful space clouds and stars | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/nebula.json` |
+| **46** | **Shield**: Gold, silver and bronze shields with 3, 2 and 1 stars | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/shield.json` |
+| **47** | **Bracket**: White letters between two colourful brackets | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/bracket.json` |
+| **48** | **Ribbon**: Stitched ribbon banner with folded ends | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/ribbon.json` |
+| **49** | **Mirror**: Glowing letters reflected on a shiny floor | `https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/mirror.json` |
 
 ---
 
