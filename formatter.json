@@ -1,0 +1,4 @@
+{
+ "name": "Streams{stream.resolution::replace('2160p','\u2060\u200b\u200b\u200b\u2060')::replace('1080p','\u2060\u200b\u200b\u200c\u2060')::replace('720p','\u2060\u200b\u200c\u200b\u2060')::replace('4320p','\u2060\u200b\u200c\u200c\u2060')::replace('1440p','\u2060\u200c\u200b\u200b\u2060')::replace('576p','\u2060\u200c\u200b\u200c\u2060')::replace('480p','\u2060\u200c\u200c\u200b\u2060')::replace('360p','\u2060\u200c\u200c\u200c\u2060')::replace('240p','\u2060\u200b\u200b\u200b\u200b\u2060')::replace('144p','\u2060\u200b\u200b\u200b\u200c\u2060')::replace('Unknown','')}",
+ "description": ""
+}
