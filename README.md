@@ -4,6 +4,8 @@
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
+**Exact versions:** every pack also has a version ending in `-exact.json`, such as `accent-exact.json`. It never shows two resolutions on one link, but it only works if your AIOStreams formatter sends the resolution as hidden characters. Without that, no badges will show, so use the normal URL.
+
 ![Badges 1 to 5](preview-1.png)
 
 ![Badges 6 to 10](preview-2.png)
