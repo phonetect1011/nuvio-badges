@@ -103,6 +103,32 @@
    "tagStyle": "filled and bordered",
    "isEnabled": true,
    "type": "filter"
+  },
+  {
+   "id": "res-240p",
+   "groupId": "resolution",
+   "name": "240p LOW",
+   "pattern": "(?is)^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|144p)\\b).)*?\\b(?:240p)\\b",
+   "imageURL": "https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/images/studio/res-240p.png",
+   "tagColor": "#00000000",
+   "borderColor": "#00000000",
+   "textColor": "#00000000",
+   "tagStyle": "filled and bordered",
+   "isEnabled": true,
+   "type": "filter"
+  },
+  {
+   "id": "res-144p",
+   "groupId": "resolution",
+   "name": "144p LOW",
+   "pattern": "(?is)^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p)\\b).)*?\\b(?:144p)\\b",
+   "imageURL": "https://raw.githubusercontent.com/phonetect1011/nuvio-badges/main/images/studio/res-144p.png",
+   "tagColor": "#00000000",
+   "borderColor": "#00000000",
+   "textColor": "#00000000",
+   "tagStyle": "filled and bordered",
+   "isEnabled": true,
+   "type": "filter"
   }
  ],
  "groups": [

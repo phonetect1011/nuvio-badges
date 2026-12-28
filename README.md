@@ -1,6 +1,6 @@
 # Badges for Nuvio
 
-104 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p and 360p.
+104 original badge styles. Each one has matching resolution badges: 4K, 1080p, 720p, 8K, 1440p, 576p, 480p, 360p, 240p and 144p.
 
 **How to use:** find the number of the badge you like in the pictures, then [scroll to the list at the bottom](#badge-list) and copy the URL with the same number. Paste it into Nuvio's badge setting.
 
